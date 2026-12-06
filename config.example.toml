@@ -1,0 +1,16 @@
+# Kopieer dit voorbeeld naar config.toml en vul alleen je eigen instellingen aan.
+venue_id = "413285"
+menu_item_id = "TR3718139"
+option_id = "6620587"
+treatment_name = "Vrouwen - Wassen, knippen & drogen"
+cutoff_date = "2026-12-21" # Exclusief: alleen datums vóór deze dag melden.
+timezone = "Europe/Amsterdam"
+
+# Lege lijsten betekenen: alle weekdagen en alle tijden accepteren.
+# Weekdagen zijn 0=maandag t/m 6=zondag. preferred_times zijn exacte starttijden.
+preferred_weekdays = []
+preferred_times = []
+
+# ntfy-topic: gebruik lokaal config.toml of de omgevingsvariabele NTFY_TOPIC.
+# Voeg voor GitHub Actions de topicnaam toe als repository secret NTFY_TOPIC.
+ntfy_topic = ""
